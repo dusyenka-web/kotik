@@ -202,7 +202,7 @@ body.lay #touch{z-index:9;pointer-events:none}body.lay #touch .tb{pointer-events
  <h2>Сетевая игра</h2>
  <p class="help" style="max-width:680px;text-align:center;margin:0 0 12px">Создай комнату для друзей или найди матч. В этой тестовой версии уже работают комнаты, подбор игроков и отображение позиций. Синхронизация урона и игровых раундов пока не подключена.</p>
  <div class="panel" style="width:min(560px,96%);display:flex;flex-direction:column;gap:10px">
-  <label>Адрес сервера WebSocket</label><input id="onlineServer" value="ws://localhost:3000" style="padding:12px;border-radius:8px;border:1px solid #596584;background:#11182a;color:white;font-size:16px">
+  <label>Адрес сервера WebSocket</label><input id="onlineServer" value="wss://kotik-hvv0.onrender.com" style="padding:12px;border-radius:8px;border:1px solid #596584;background:#11182a;color:white;font-size:16px">
   <label>Имя игрока</label><input id="onlineName" maxlength="18" value="Игрок" style="padding:12px;border-radius:8px;border:1px solid #596584;background:#11182a;color:white;font-size:16px">
   <div class="row"><button class="main" id="onlineConnect">Подключиться</button><span id="onlineStatus">Не подключено</span></div>
   <div class="row"><button id="onlineQuick">⚡ Быстрый поиск</button><button id="onlineCreate">＋ Создать комнату</button></div>
