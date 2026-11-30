@@ -1525,7 +1525,16 @@ Promise.all(Object.keys(IMG).map(k=>new Promise((res,rej)=>{const i=new Image();
   if(m.type==='error'){status(m.message||'Ошибка сервера');return}
   if(m.type==='room'){O.room=m.room;O.inRoom=true;O.team=(O.room.players.find(p=>p.id===O.playerId)||{}).team||0;roomView();status('В комнате '+O.room.code,true);return}
   if(m.type==='left'){O.room=null;O.inRoom=false;O.players.clear();roomView();return}
-  if(m.type==='matchStart'){O.room=m.room;O.inRoom=true;O.mode=O.room.mode;O.team=(O.room.players.find(p=>p.id===O.playerId)||{}).team||0;roomView();status('Матч найден! Нажми «Начать матч»',true);return}
+  if(m.type==='matchStart'){
+  O.room=m.room;
+  O.inRoom=true;
+  O.mode=O.room.mode;
+  O.team=(O.room.players.find(p=>p.id===O.playerId)||{}).team||0;
+  roomView();
+  play();
+  status('Матч запущен!',true);
+  return;
+}
   if(m.type==='state'){
    if(!O.inRoom||!G||!P)return;
    const p=m.player;if(!p||p.id===O.playerId)return;
