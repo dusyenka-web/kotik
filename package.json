@@ -1,0 +1,9 @@
+{
+  "name": "kotost-strike-online",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Online lobby and position relay prototype for Kotost Strike",
+  "main": "server.js",
+  "scripts": {"start": "node server.js"},
+  "dependencies": {"ws": "^8.18.0"}
+}
